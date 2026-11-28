@@ -1,3 +1,10 @@
+> [!WARNING]
+> **This project is archived and no longer maintained.**
+>
+> I've moved on to building a new pure-Rust UI framework based on this work. It will live at [github.com/golok727/moonlight](https://github.com/golok727/moonlight) or [github.com/golok727/mooui](https://github.com/golok727/mooui).
+>
+> *(These links are currently private, though the repo might already be open source by the time you're reading this.)*
+
 <div align="center">
   <img src="etc/logo.svg" width="140" alt="Uzumak" />
 
